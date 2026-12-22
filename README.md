@@ -1,2 +1,2 @@
 # SMB-share-fix
-ez bat
+下载后右键管理员运行bat文件即可
